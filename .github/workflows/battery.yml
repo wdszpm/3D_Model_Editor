@@ -17,4 +17,4 @@ permissions:
 jobs:
   battery:
     name: Gate Battery
-    uses: d9rectdesk/Gate/.github/workflows/battery-reusable.yml@main
+    uses: wdszpm/Gate/.github/workflows/battery-reusable.yml@main
